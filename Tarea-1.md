@@ -1,9 +1,9 @@
-### Ejemplos de Algoritos
+# Ejemplos de Algoritos
 
-# Nombres:
+## Nombres:
 _*Jonathan Sangurima*_
 
-## Algoritmos de la vida cotidiana:
+### Algoritmos de la vida cotidiana:
 EJEMPLO 1: Como encender la televisión
 1. Dirigirse hacia la televisión.
 2. Tomar el control remoto.
@@ -22,7 +22,7 @@ EJEMPLO 3: Cargar un celular
 3. Conectar el cargador.
 4. Asentar el teléfono.
 
-## Algoritmos que resuelvan problemas matemáticos:
+### Algoritmos que resuelvan problemas matemáticos:
 EJEMPLO 1:
 
 <img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ejemplo1.jpg" width="500">
