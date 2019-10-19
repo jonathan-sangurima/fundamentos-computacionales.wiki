@@ -31,7 +31,7 @@ _*Jonathan Sangurima*_
 
 5. Suma los valores finales. Ahora, suma los números escritos debajo de la línea. Esto es lo que debes hacer: 128 + 0 + 0 + 16 + 8 + 0 + 2 + 1 = 155. Ese es el equivalente decimal del número binario 10011011. 
 
-https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ima6.jpg" width="500">
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ima6.jpg" width="500">
 
 
 6. Escribe la respuesta junto con el subíndice base. Ahora, todo lo que tienes que hacer es escribir 15510, para mostrar que vas a trabajar con un número decimal, el cual debe operar en potencia de 10. Mientras más practiques la conversión de binario a decimal, más fácil te será memorizar las potencias de dos y podrás realizar la conversión más rápido. 
