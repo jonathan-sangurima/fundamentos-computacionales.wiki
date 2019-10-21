@@ -49,15 +49,16 @@ Represente, utilizando los operadores y los símbolos de lógica simbólica, las
 
 **1. onto o ra es igual a PrecioPro cto multiplicado por el Precio nitrario, menos el onto esc que se haya autorizado.**
 
+Obra <-(PrecioProcto * PrecioNitario) -onoescento
 
 
 **2. Atori aci n re ito sólo es posible si onto o ra es menor que r ito es onible.**
 
-
+Atoriancinreito = if( ontoora < ritoinsonible)
 
 **3. ec a o re ito es lo contrario a A tori aci n r ito.**
 
-
+Ecaroreito -(Atoriancinrito)
 
 
 # EJERCICIOS LIBRO FARRELL
