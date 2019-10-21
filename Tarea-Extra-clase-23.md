@@ -61,77 +61,111 @@ Represente, utilizando los operadores y los símbolos de lógica simbólica, las
 
 **1. Explique por que cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted.**
 
-a) d   
+a) **d**   
   
 No puede ser nombre de variable por que no representa ningún valor.
 
-b) dsctamt
+b) **dsctamt**
 
 No puede ser nombre de variables por que no tiene ningún significado.
 
-c) discountAmount
+c) **discountAmount**
 
 Si puede ser un nombre de variable por que representa
 a un descuento.
 
-d) discount Amount
+d) **discount Amount**
 
 No puede ser nombre de variable por que no debe haber espacios en el nombre.
 
-e) discount
+e) **discount**
 
 Si puede ser un nombre de variable por que representa
 a un importe.
 
-f) discountAmountForEachNewCustomer
+f) **discountAmountForEachNewCustomer**
 
 Si puede ser un nombre de variable por que representa
 la programación lógica y diseño.
 
-g) discountYear2013
+g) **discountYear2013**
 
 Si puede ser un nombre de variable por que representa
 a un importe del año 2013.
 
-h) 2013Discountyear
+h) **2013Discountyear**
 
 No puede ser nombre de variable por que el nombre debe ser separado por mayúsculas.
 
 **2.Si productCost y productPrice son variables numericas  y productName es una variable de cadena, ¿cuales de las siguientes declaraciones son asignaciones validas? Si una declaracion no lo es, explique por que no.**
 
-a) productCost = 100
+a) **productCost = 100**
 
-b) productPrice = productcost
+Si es valida.
 
-c) productPrice = productName
+b) **productPrice = productcost**
 
-d) productPrice = "24.50"
+No porque las dos representan variables de cadena.
 
-e) 15.67 = productCost
+c) **productPrice = productName**
 
-f) productCost = 1,345.52
+No puede ser variable por que no representa nada el producto.
 
-g) productCost = productPrice -10
+d) **productPrice = "24.50"**
 
-h) productName = "tapete para ratón"
+No porque cantidades no pueden estar entre comillas.
 
-i) productCost + 20 = productPrice
+e) **15.67 = productCost**
 
-j) productName = 3 inch nails
+No porque la variable tiene que estar antes que la cantidad.
 
-k) productName = 43
+f) **productCost = 1,345.52**
 
-l) productName = "44"
+Si es valida.
 
-m) "99" = productName
+g) **productCost = productPrice -10**
 
-n) productName = brush
+No puede ser variable por que no representa nada el costo del producto
 
-o) battery = productName
+h) **productName = "tapete para ratón"**
 
-p) p4roductPrice = productPrice
+Si es valida.
 
-q) productName = productCost
+i) **productCost + 20 = productPrice**
+
+No puede ser variable por que no representa nada el costo del producto
+
+j) **productName = 3 inch nails**
+
+No es valida porque la variable cadena no puede llevar numeros.
+
+k) **productName = 43**
+
+No es valida porque la variable nombre no representa valor.
+
+l) **productName = "44"**
+
+No es valida porque la variable nombre no representa valor.
+
+m) **"99" = productName**
+
+No porque la variable tiene que estar antes.
+
+n) **productName = brush**
+
+Si es valida.
+
+o) **battery = productName**
+
+Si es valida.
+
+p) **productPrice = productPrice**
+
+No es valida porque no representa nada la variable producto.
+
+q) **productName = productCost**
+
+No porque porque no representa nada la variable producto.
 
 **3. Suponga que income = 8 y expense = 6.¿Cual es el valor de cada una de las siguientes expresiones?**
 
