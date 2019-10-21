@@ -1,7 +1,8 @@
-# EJERCICIOS
 
 ## Nombres:
 _*Jonathan Sangurima*_
+
+# EJERCICIOS LIBRO FELIPE-RAMIREZ
 
 ## Ejercicio 05.01
 Resuelva las expresiones, una por una, en orden de preferencia. Subraye en cada linea la expresión que ha de resolver. 
@@ -40,5 +41,92 @@ _True_
 _2.5_
 
      
+## Ejercicio 05.02
+Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen.
+
+**1. onto o ra es igual a PrecioPro cto multiplicado por el Precio nitrario, menos el onto esc que se haya autorizado.**
 
 
+
+**2. Atori aci n re ito sólo es posible si onto o ra es menor que r ito es onible.**
+
+
+
+**3. ec a o re ito es lo contrario a A tori aci n r ito.**
+
+
+
+
+# EJERCICIOS LIBRO FARRELL
+
+**1. Explique por que cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted.**
+
+a) d   
+  
+No puede ser nombre de variable por que no representa ningún valor.
+
+b) dsctamt
+
+
+
+c) discountAmount
+
+
+
+d) discount Amount
+
+e) discount
+
+f) discountAmountForEachNewCustomer
+
+g) discountYear2013
+
+h) 2013Discountyear
+
+**2.Si productCost y productPrice son variables numericas  y productName es una variable de cadena, ¿cuales de las siguientes declaraciones son asignaciones validas? Si una declaracion no lo es, explique por que no.**
+
+a) productCost = 100
+
+b) productPrice = productcost
+
+c) productPrice = productName
+
+d) productPrice = "24.50"
+
+e) 15.67 = productCost
+
+f) productCost = 1,345.52
+
+g) productCost = productPrice -10
+
+h) productName = "tapete para ratón"
+
+i) productCost + 20 = productPrice
+
+j) productName = 3 inch nails
+
+k) productName = 43
+
+l) productName = "44"
+
+m) "99" = productName
+
+n) productName = brush
+
+o) battery = productName
+
+p) p4roductPrice = productPrice
+
+q) productName = productCost
+
+**3. Suponga que income = 8 y expense = 6.¿Cual es el valor de cada una de las siguientes expresiones?**
+
+a) income + expense * 2
+
+b) income + 4 - expense / 2
+
+c) (income + expense) * 2 
+
+d) income - 3 * 2 + expense
+
+e) 4 * ((income - expense) + 2) + 10
