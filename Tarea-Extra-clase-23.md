@@ -67,21 +67,35 @@ No puede ser nombre de variable por que no representa ningún valor.
 
 b) dsctamt
 
-
+No puede ser nombre de variables por que no tiene ningún significado.
 
 c) discountAmount
 
-
+Si puede ser un nombre de variable por que representa
+a un descuento.
 
 d) discount Amount
 
+No puede ser nombre de variable por que no debe haber espacios en el nombre.
+
 e) discount
+
+Si puede ser un nombre de variable por que representa
+a un importe.
 
 f) discountAmountForEachNewCustomer
 
+Si puede ser un nombre de variable por que representa
+la programación lógica y diseño.
+
 g) discountYear2013
 
+Si puede ser un nombre de variable por que representa
+a un importe del año 2013.
+
 h) 2013Discountyear
+
+No puede ser nombre de variable por que el nombre debe ser separado por mayúsculas.
 
 **2.Si productCost y productPrice son variables numericas  y productName es una variable de cadena, ¿cuales de las siguientes declaraciones son asignaciones validas? Si una declaracion no lo es, explique por que no.**
 
