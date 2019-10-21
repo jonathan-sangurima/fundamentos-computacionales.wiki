@@ -40,9 +40,12 @@ _True_
 
 _2.5_
 
+
+
      
 ## Ejercicio 05.02
 Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen.
+
 
 **1. onto o ra es igual a PrecioPro cto multiplicado por el Precio nitrario, menos el onto esc que se haya autorizado.**
 
@@ -96,6 +99,9 @@ a un importe del año 2013.
 h) **2013Discountyear**
 
 No puede ser nombre de variable por que el nombre debe ser separado por mayúsculas.
+
+
+
 
 **2.Si productCost y productPrice son variables numericas  y productName es una variable de cadena, ¿cuales de las siguientes declaraciones son asignaciones validas? Si una declaracion no lo es, explique por que no.**
 
@@ -167,14 +173,26 @@ q) **productName = productCost**
 
 No porque porque no representa nada la variable producto.
 
+
+
 **3. Suponga que income = 8 y expense = 6.¿Cual es el valor de cada una de las siguientes expresiones?**
 
-a) income + expense * 2
+a) **income + expense * 2**
 
-b) income + 4 - expense / 2
+28
 
-c) (income + expense) * 2 
+b) **income + 4 - expense / 2**
 
-d) income - 3 * 2 + expense
+3
 
-e) 4 * ((income - expense) + 2) + 10
+c) **(income + expense) * 2 **
+
+28
+
+d) **income - 3 * 2 + expense**
+
+16
+
+e) **4 * ((income - expense) + 2) + 10**
+
+26
