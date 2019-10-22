@@ -67,11 +67,11 @@ Ecaroreito -(Atoriancinrito)
 
 a) **d**   
   
-No puede ser nombre de variable por que no representa ningún valor.
+Si porque de es una variable.
 
 b) **dsctamt**
 
-No puede ser nombre de variables por que no tiene ningún significado.
+Si puede ser una variable por que respresenta algo.
 
 c) **discountAmount**
 
@@ -112,7 +112,7 @@ Si es valida.
 
 b) **productPrice = productcost**
 
-No porque las dos representan variables de cadena.
+Si es valida.
 
 c) **productPrice = productName**
 
@@ -120,7 +120,7 @@ No puede ser variable por que no representa nada el producto.
 
 d) **productPrice = "24.50"**
 
-No porque cantidades no pueden estar entre comillas.
+No porque entre comillas solo van variables de tipo cadena.
 
 e) **15.67 = productCost**
 
@@ -132,7 +132,7 @@ Si es valida.
 
 g) **productCost = productPrice -10**
 
-No puede ser variable por que no representa nada el costo del producto
+Si por que ambas son de tipo cadena
 
 h) **productName = "tapete para ratón"**
 
@@ -140,7 +140,7 @@ Si es valida.
 
 i) **productCost + 20 = productPrice**
 
-No puede ser variable por que no representa nada el costo del producto
+Si es valida.
 
 j) **productName = 3 inch nails**
 
@@ -156,7 +156,7 @@ No es valida porque la variable nombre no representa valor.
 
 m) **"99" = productName**
 
-No porque la variable tiene que estar antes.
+No porque un numero no es variable de tipo cadena.
 
 n) **productName = brush**
 
@@ -168,11 +168,11 @@ Si es valida.
 
 p) **productPrice = productPrice**
 
-No es valida porque no representa nada la variable producto.
+Si es valida.
 
 q) **productName = productCost**
 
-No porque porque no representa nada la variable producto.
+Si es valida
 
 
 
