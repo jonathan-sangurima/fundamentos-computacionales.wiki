@@ -264,6 +264,7 @@ Clave	       Clave deseada para el correo	Entrada	         X(4)[4(0-9)]
 
 **Mini especificaciones**
 
+INICIO
 
 //Declaración de variables
 
