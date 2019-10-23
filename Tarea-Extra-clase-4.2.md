@@ -215,6 +215,7 @@ INICIO
 7.	Ingresar usuario para el correo
 8.	Ingresar clave para el correo
 9.	Presentar correo creado
+
 FIN
 
 NOMBRE
