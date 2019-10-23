@@ -197,3 +197,148 @@ d) **income - 3 * 2 + expense**
 e) **4 * ((income - expense) + 2) + 10**
 
 26
+
+
+
+
+
+
+## **1.	Se requiere crear una cuenta de correo electrónico**.
+
+INICIO
+1.	Ingresar el nombre del usuario 1
+2.	Ingresar el nombre del usuario 2
+3.	Ingresar el apellido del usuario 1
+4.	Ingresar el apellido del usuario 2
+5.	Ingresar fecha de nacimiento
+6.	Ingresar edad
+7.	Ingresar usuario para el correo
+8.	Ingresar clave para el correo
+9.	Presentar correo creado
+FIN
+
+NOMBRE
+VARIABLE	       DESCRIPCION	       TIPO DE DATO	DOMINIO
+
+Nombre1	            Nombre del usuario 1	Entrada	         X(20)
+
+Nombre2	            Nombre del usuario 2	Entrada	         X(20)
+
+Apellido1         Apellido del usuario 1	Entrada	         X(20)
+
+Apellido2         Apellido del usuario 2	Entrada	         X(20)
+
+Anio_nac     Fecha de nacimiento del usuario	Entrada	         i[1-n]
+
+Edad	             Edad del usuario	        Entrada	         i[0-120]
+
+Usuario 	Usuario desead para el correo	Entrada	         X(20)
+
+Clave	       Clave deseada para el correo	Entrada	         X(4)[4(0-9)]
+
+
+
+**Algoritmo orientado a datos**
+
+
+
+1.	Ingresar, nombre1 x(20)
+
+2.	Ingresar, nombre2 x(20)
+
+3.	Ingresar, apellido1 x(20)
+
+4.	Ingresar, apellido2 x(20)
+
+5.	Ingresar, anio_nac i[1-n] 
+
+6.	Ingresar, edad i[120]
+
+7.	Ingresar, usuario x(20)
+
+8.	Ingresar, clave x(4)[4(0-9)]
+
+
+
+
+**Mini especificaciones**
+
+
+//Declaración de variables
+
+
+    nombre 1, nombre 2 x(20)
+
+    apellido 1, apellido 2 x(20)
+
+    anio_nac i[1-n]
+
+    edad i[0-120]
+
+    usuario x(20)
+
+    clave x(4)[4(0-9)]
+
+
+//Inicialización de variables
+
+
+    edad <-- 0
+
+
+    anio_nac <--0
+
+
+//Entrada de datos
+
+    <<”Ingresar nombre personal 1”
+
+    >>nombre1
+
+    <<”Ingresar nombre personal 2”
+
+    >>nombre2
+
+    <<”Ingresar apellido personal 1”
+
+    >>apellido1
+
+    <<”Ingresar apellido personal 2”
+
+    >>apellido2
+
+    <<”Ingresar año de nacimiento”
+
+    >>anio_nac
+
+    <<”Ingresar edad”
+
+    >>edad
+
+    <<”Ingresar usuario”
+
+    >>usuario
+
+    <<”Ingresar clave”
+
+    >>clave
+
+
+//Proceso
+
+    <<”El correo creado:”
+
+        + usuario, + clave,
+
+         “es :”, + correo
+
+FIN
+
+
+## **2.	Se requiere resolver una regla de tres simple.**
+
+### º Ayer 2 camiones transportaron una mercadería desde el puerto hasta el almacén. Hoy 3 camiones, iguales a los de ayer tendrán que hacer 6 viajes para transportar la misma cantidad de mercadería del almacén al centro comercial. ¿Cuántos viajes tuvieron que hacer ayer los camiones?
+
+          Camiones          Viajes necesarios
+             3                       6
+             2                       x
