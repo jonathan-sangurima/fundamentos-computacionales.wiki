@@ -218,24 +218,7 @@ INICIO
 
 FIN
 
-NOMBRE
-VARIABLE	       DESCRIPCION	       TIPO DE DATO	DOMINIO
-
-Nombre1	            Nombre del usuario 1	Entrada	         X(20)
-
-Nombre2	            Nombre del usuario 2	Entrada	         X(20)
-
-Apellido1         Apellido del usuario 1	Entrada	         X(20)
-
-Apellido2         Apellido del usuario 2	Entrada	         X(20)
-
-Anio_nac     Fecha de nacimiento del usuario	Entrada	         i[1-n]
-
-Edad	             Edad del usuario	        Entrada	         i[0-120]
-
-Usuario 	Usuario desead para el correo	Entrada	         X(20)
-
-Clave	       Clave deseada para el correo	Entrada	         X(4)[4(0-9)]
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/capturaBuena.jpg" width="700">
 
 
 
