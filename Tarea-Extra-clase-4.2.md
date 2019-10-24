@@ -325,5 +325,8 @@ FIN
 ### º Ayer 2 camiones transportaron una mercadería desde el puerto hasta el almacén. Hoy 3 camiones, iguales a los de ayer tendrán que hacer 6 viajes para transportar la misma cantidad de mercadería del almacén al centro comercial. ¿Cuántos viajes tuvieron que hacer ayer los camiones?
 
           Camiones          Viajes necesarios
-             3                       6
-             2                       x
+             3 ----------------->   6
+             2 ----------------->   x
+
+             x= (3 * 6) 2
+             x= **9**
