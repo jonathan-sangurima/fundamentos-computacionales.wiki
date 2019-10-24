@@ -324,5 +324,5 @@ FIN
 
 ### º Ayer 2 camiones transportaron una mercadería desde el puerto hasta el almacén. Hoy 3 camiones, iguales a los de ayer tendrán que hacer 6 viajes para transportar la misma cantidad de mercadería del almacén al centro comercial. ¿Cuántos viajes tuvieron que hacer ayer los camiones?
 
-<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/capturaBuena2.jpg" width="400">
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/capturaBuena2.jpg" width="300">
          
