@@ -3,7 +3,7 @@
 ## Nombres:
 _*Jonathan Sangurima*_
 
-### **Estructuras de entrada salida y asigncaión**
+### **Estructuras de entrada salida y asignación**
 
 
 **Estructuras de entrada/salida:**
@@ -18,7 +18,7 @@ Términos primitivos o conceptos primarios: espacio, punto, recta y plano. Hay c
 
 Las pruebas de escritorio son simulaciones del comportamiento de un algoritmo que permiten determinar la validez del mismo. Consisten en generar una tabla con tantas columnas como variables tenga el algoritmo y seguir las instrucciones poniendo los valores correspondientes.
 
-## Desarrollar un algoritmo en lenguaje natural, orientado a datos y miniespecificación para la obtencion de promedio.
+## ºDesarrollar un algoritmo en lenguaje natural, orientado a datos y miniespecificación para la obtencion de promedio.
 
 ### **Lenguaje natural:**
 
