@@ -46,13 +46,9 @@ Inicio
     _//Declaracion de variables_
 
        notaQuimes1 d[0-n]
-
        notaQuimes2 d[0-n] 
-
        promedio d[0-n]
-
        notaFinal d[0-n]
-
        anioLectico i[1-n] 
 
 
@@ -63,6 +59,8 @@ Inicio
        promedio <-- 0,
        notaFinla <-- 0,
        anioLectivo <--0
+
+    _//Entrada de datos
 
        <<"Ingresar nombre 1 del estudiante"
 
@@ -103,7 +101,79 @@ Inicio
 
 FIN
 
-   
+
+## ºDesarrollar un algoritmo en lenguaje natural, orientado a datos y miniespecificación para la obtencion de conversion de litros a galones.
+
+### **Lenguaje natural:**
+
+Inicio
+1. Ingresar precio galon
+2. Ingresar precio litro
+3. calcular la conversion de litro a galon
+4. Sumar conversion con precio.
+
+
+### **Algoritmo orientado a datos**
+
+1. Ingresar, precioGalon d[0-n]
+2. Ingrsear, precioLitro d[0-n]
+3. Ingresar, conversion d[0-n]
+4. Intresar, costoTotal d[d0-n]
+
+### **Miniespecificaión**
+
+Inicio
+
+    _//Declaracion de variables_
+
+       precioGalon d[0-n], 
+       precioLitro d[0-n]
+       conversion d[0-n],
+       costoTotal d[0-n],
+
+
+    _//Inicialización de variables
+       
+       precioGalon <-- 0
+
+       precioLitro <-- 0
+
+       conversion <-- 0
+
+       costoTOtal <-- 0
+
+    _//Entrada de datos
+
+       <<"Ingresar el precio de galon"
+
+       >> precioGalon
+
+       <<"Ingresar el precio de litro"
+
+       >> precioLitro
+
+       <<"Ingresar conversion"
+
+       >> conversion
+
+       <<"Ingresar costo total"
+
+       >> costoTotal
+
+
+    _//Proceso
+
+       conversion <-- litro * galon
+       
+       costoTotal <-- costoGalon + costoLitro
+
+       <<"La conversion de litro y galo:"
+ 
+         +galon, +litro, +costos,
+
+         "es:", +Ttoal
+
+FIN
    
     
 
