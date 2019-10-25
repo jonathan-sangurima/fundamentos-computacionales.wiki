@@ -63,40 +63,26 @@ Inicio
     _//Entrada de datos
 
        <<"Ingresar nombre 1 del estudiante"
-
        >>nombre1
-
        <<"Ingresar nombre 2 del estudiante"
-
        >> nombre2
-
-       <<"Ingresar apellido 1 del estudiante"
- 
+       <<"Ingresar apellido 1 del estudiante" 
        >> apellido1
-
        <<"Ingresar apellido 2 del estudiante"
-
        >> apellido2
- 
        <<"Ingresar nota 1 del estudiante"
-
        >> notaQuimes1
-
        <<"Ingresar nota 2 del estudiante"
-
        >> notaQuime2
 
 
     _//Proceso_
 
        promedio<-- notaQuimes1 + notaQuimes2
-
        notaFinal<-- promedio/2
 
        <<"La nota final del estudiante:"
-
        +notaQuimes1 + notaQuimes2 /2
-
        "es:", +notaFinal
 
 FIN
@@ -135,42 +121,29 @@ Inicio
     _//Inicialización de variables
        
        precioGalon <-- 0
-
        precioLitro <-- 0
-
        conversion <-- 0
-
        costoTOtal <-- 0
 
     _//Entrada de datos
 
        <<"Ingresar el precio de galon"
-
        >> precioGalon
-
        <<"Ingresar el precio de litro"
-
        >> precioLitro
-
        <<"Ingresar conversion"
-
        >> conversion
-
        <<"Ingresar costo total"
-
        >> costoTotal
 
 
     _//Proceso
 
        conversion <-- litro * galon
-       
        costoTotal <-- costoGalon + costoLitro
 
        <<"La conversion de litro y galo:"
- 
          +galon, +litro, +costos,
-
          "es:", +Ttoal
 
 FIN
