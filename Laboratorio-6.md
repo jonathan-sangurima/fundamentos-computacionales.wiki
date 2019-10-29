@@ -3,7 +3,7 @@ _*Jonathan Sangurima*_
 
 ## **_ºDel libro de Mancilla, pag 60 convertir los ejercicios desde el 3.7 al 3.15 en miniespecificaciones._**
 
-**3.7**
+## **3.7**
 
 Inicio
 
@@ -39,7 +39,7 @@ Inicio
 
 Fin
     
-**3.8**
+## **3.8**
 
 
 Inicio
@@ -72,7 +72,7 @@ Inicio
 
 Fin
 
-**3.9**
+## **3.9**
 
 Inicio
 
@@ -110,7 +110,7 @@ Inicio
 
 Fin
 
-**3.10**
+## **3.10**
 
 Inicio
 
@@ -138,7 +138,7 @@ Inicio
     
 Fin
 
-**3.11 **
+## **3.11 **
 
 Inicio
 
@@ -172,7 +172,7 @@ Inicio
 
 Fin
 
-**3.12**
+## **3.12**
 
 Inicio
 
@@ -206,7 +206,7 @@ Inicio
     
 Fin
 
-**3.13**
+## **3.13**
 
 Inicio
 
@@ -250,7 +250,7 @@ Inicio
     
 Fin
 
-**3.14**
+## **3.14**
 
 Inicio
 
@@ -284,7 +284,7 @@ Inicio
     
 Fin
 
-**3.15**
+## **3.15**
 
 Inicio
 
