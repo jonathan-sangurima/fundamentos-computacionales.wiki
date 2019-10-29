@@ -15,9 +15,17 @@ PSeInt está pensado para asistir a los estudiantes que se inician en la constru
 1. Iniciamos hubicandonos en el link de descarga.
 2. Hacemos clic en la opción descargar el programa.
 
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ps1.png" width="500">
+
 3. Hacemos clic en la opcion que necesitemos en este caso en Descargar instalador para microsoft windows
+
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ps2.png" width="500">
 
 4. Nos aparecera una ventana emergente de mensaje damos en guardar.
 5. En el mensaje de instalacion procedemos a realizar la intalacion verificando el lugar de guardado y licencias.
 
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ps3.png" width="500">
+
 6. Y damos en terminar la instalación y ya podemos utilizar el programa.
+
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/fundamentos-computacionales/master/ps4.png" width="500">
