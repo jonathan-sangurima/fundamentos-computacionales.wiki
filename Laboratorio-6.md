@@ -7,35 +7,35 @@ _*Jonathan Sangurima*_
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    base, i[0-n], area, i[0-n], altura, i[0-n]
+        base, i[0-n], area, i[0-n], altura, i[0-n]
 
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    base <-- 0, altura <-- 0, area <-- 0 
+        base <-- 0, altura <-- 0, area <-- 0 
 
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el valor de area"
+        <<"Ingresar el valor de area"
 
-    >> area
+        >> area
 
-    <<"Ingresar el valor de altura"
+        <<"Ingresar el valor de altura"
 
-    >> altura
+        >> altura
 
-    << "Ingresar el valor de base"
+        << "Ingresar el valor de base"
 
-    >> base
+        >> base
 
-  //proceso
+      //proceso
 
-    area <-- (base * altura)/2
+        area <-- (base * altura)/2
 
-  //Salida
+      //Salida
 
-    <<"El area del triangulo es", +area
+        <<"El area del triangulo es", +area
 
 Fin
     
@@ -44,31 +44,31 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    r, i[0-n], l, i[0-n], pi, d[0-n]
+        r, i[0-n], l, i[0-n], pi, d[0-n]
 
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    r <-- 0, l <-- 0, pi <-- 0
+        r <-- 0, l <-- 0, pi <-- 0
 
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el radio"
+        <<"Ingresar el radio"
 
-    >> r
+        >> r
 
-    <<"Ingresar valor constante de pi"
+        <<"Ingresar valor constante de pi"
 
-    >> pi
+        >> pi
 
-  //proceso
+      //proceso
 
-    l <-- (2*pi*r)
+        l <-- (2*pi*r)
 
-  //Salida
+      //Salida
 
-    <<"La longitud de la circunferencia es", +l
+        <<"La longitud de la circunferencia es", +l
 
 Fin
 
@@ -76,37 +76,37 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    g, i[0-n], r, i[0-n], pi, d[0-n], h, i[0-n], v, i[0-n]
+        g, i[0-n], r, i[0-n], pi, d[0-n], h, i[0-n], v, i[0-n]
 
-  //Inicializacion de variables
+      //Inicializacion de variables
     
-    g <-- 0, r <-- 0, pi <-- 0, h <-- 0, v <--0
+        g <-- 0, r <-- 0, pi <-- 0, h <-- 0, v <--0
 
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar valor de radio"
+        <<"Ingresar valor de radio"
 
-    >> r
+        >> r
 
-    <<"Ingresar valor de generatriz"
+        <<"Ingresar valor de generatriz"
 
-    >> g
+        >> g
 
-    <<"Ingresar el valor constante de pi"
+        <<"Ingresar el valor constante de pi"
 
-    >> pi
+        >> pi
 
-  //proceso
+      //proceso
 
-    h <-- ("raiz cuadrada de" g*g-r*r)
+        h <-- ("raiz cuadrada de" g*g-r*r)
 
-    v <-- (( pi*r*r*h)/3)
+        v <-- (( pi*r*r*h)/3)
 
-  //Salida
+      //Salida
     
-    <<"El volumen del cono es", +v
+        <<"El volumen del cono es", +v
 
 Fin
 
@@ -114,27 +114,27 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    c, i[0-n], n, i[0-n]
+        c, i[0-n], n, i[0-n]
 
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    c <-- 0, n <-- 0
+        c <-- 0, n <-- 0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el numeros de servidores"
+        <<"Ingresar el numeros de servidores"
     
-    >> n
+        >> n
 
-  //proceso
+      //proceso
 
-    c <-- ( n*(n-1)/2)
+        c <-- ( n*(n-1)/2)
     
-  //Salida
+      //Salida
 
-    <<"Existe un numero de conecciones es", +n
+        <<"Existe un numero de conecciones es", +n
     
 Fin
 
@@ -142,33 +142,33 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    n, i[0-n], mCC, i[0-n]
+        n, i[0-n], mCC, i[0-n]
     
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    n <--0, mCC <--0
+        n <--0, mCC <--0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el numero de habitantes"
+        <<"Ingresar el numero de habitantes"
 
-    >> n
+        >> n
     
-  //proceso
+      //proceso
  
-    mCC <-- (4*175*n)
+        mCC <-- (4*175*n)
     
-  //Salida
+      //Salida
 
-    <<"Una ciudad con un numero de =", n1,"millones de habitantes"
+        <<"Una ciudad con un numero de =", n1,"millones de habitantes"
 
-    <<"contamina ="mCC,"millones de metros cubicos de H2O"
+        <<"contamina ="mCC,"millones de metros cubicos de H2O"
 
-       //Si n= 1 millon, 700 millones de metros cubicos de agua 
+           //Si n= 1 millon, 700 millones de metros cubicos de agua 
 
-       //son contaminados
+           //son contaminados
 
 Fin
 
@@ -176,33 +176,33 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    r1, i[0-n], r2, i[0-n], rt, i[0-n]
+        r1, i[0-n], r2, i[0-n], rt, i[0-n]
     
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    r1 <-- 0, r2 <-- 0, rt <-- 0
+        r1 <-- 0, r2 <-- 0, rt <-- 0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar resistencia 1"
+        <<"Ingresar resistencia 1"
 
-    >> r1
+        >> r1
 
-    <<"Ingresar resitencia 2"
+        <<"Ingresar resitencia 2"
 
-    >> r2
+        >> r2
     
-  //proceso
-
-   rt <-- (1/((1/r1)+(1/r2)))
+      //proceso
+  
+       rt <-- (1/((1/r1)+(1/r2)))
     
-  //Salida
+      //Salida
 
-    <<"Para un circuito con dos resistores =",r1,",",r2
+        <<"Para un circuito con dos resistores =",r1,",",r2
 
-    <<"Conectado en paralelo, la resistencia total es", +rt
+        <<"Conectado en paralelo, la resistencia total es", +rt
     
 Fin
 
@@ -210,43 +210,43 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    rMa, i[0-n], rMe, i[0-n], g, i[0-n], pi, d[0-n], a, i[o-n]
+        rMa, i[0-n], rMe, i[0-n], g, i[0-n], pi, d[0-n], a, i[o-n]
     
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    rMa <-- 0, rMe <-- 0, g <-- 0, pi <-- 0, a <-- 0
+        rMa <-- 0, rMe <-- 0, g <-- 0, pi <-- 0, a <-- 0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el valor de radio mayor"
+        <<"Ingresar el valor de radio mayor"
 
-    >> rMa
+        >> rMa
 
-    <<"Ingresar el valor de radio menor"
+        <<"Ingresar el valor de radio menor"
 
-    >> rMe
+        >> rMe
 
-    <<"Ingresar el valor contante de pi"
+        <<"Ingresar el valor contante de pi"
 
-    >> pi
+        >> pi
 
-    <<"Ingresar el valor de grados"
+        <<"Ingresar el valor de grados"
 
-    >> g
+        >> g
     
-  //proceso
+      //proceso
 
-    a <-- (( pi*(rMa -rMe*rMe)*g)/360)
+        a <-- (( pi*(rMa -rMe*rMe)*g)/360)
     
-  //Salida
+      //Salida
 
-    <<"Para un trapecio de radio mayor y de radio menor iguales a =", +rMa,",",+rMe
+        <<"Para un trapecio de radio mayor y de radio menor iguales a =", +rMa,",",+rMe
 
-    <<"Si el trapecio tiene una amplitud en grados de =",ag
+        <<"Si el trapecio tiene una amplitud en grados de =",ag
 
-    <<"El area del trapecio circular es igual a =", +a
+        <<"El area del trapecio circular es igual a =", +a
     
 Fin
 
@@ -254,33 +254,33 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    c, i[0-n], k, i[0-n], t d[0-n], vP, i [0-n]
+        c, i[0-n], k, i[0-n], t d[0-n], vP, i [0-n]
     
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    c <-- 0, k <-- 0, t <-- 0, vP <-- 0
+        c <-- 0, k <-- 0, t <-- 0, vP <-- 0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<""Ingresar el valor de capital"
+        <<""Ingresar el valor de capital"
 
-    >> c
+        >> c
  
-    <<"Ingresar el numero de años"
+        <<"Ingresar el numero de años"
 
-    >> k
+        >> k
     
-  //proceso
+      //proceso
 
-    t <-- (7/100)
+        t <-- (7/100)
 
-    vP <-- ( c/(1+t)*k)
+        vP <-- ( c/(1+t)*k)
     
-  //Salida
+      //Salida
 
-    <<"El valor presnete de la inversion es", +vP
+        <<"El valor presnete de la inversion es", +vP
     
 Fin
 
@@ -288,34 +288,34 @@ Fin
 
 Inicio
 
-  //Declaracion de variables
+      //Declaracion de variables
 
-    d, i[0-n], n, i[0-n], c, i[0-n]
+        d, i[0-n], n, i[0-n], c, i[0-n]
     
-  //Inicializacion de variables
+      //Inicializacion de variables
 
-    d <-- 0, n <--0, c <-- 0
+        d <-- 0, n <--0, c <-- 0
     
-  //Entrada de datos 
+      //Entrada de datos 
 
-    <<"Ingresar el valor de el digito"
+        <<"Ingresar el valor de el digito"
 
-    >> d
+        >> d
+ 
+        <<"Ingresar el numero de desplazamiento aplicado"
 
-    <<"Ingresar el numero de desplazamiento aplicado"
-
-    >> n
+        >> n
     
-  //proceso
+      //proceso
 
-    c <--( d+n)mod10)
+         c <--( d+n)mod10)
     
-  //Salida
+      //Salida
 
-    <<"El digito de entrada",+d
+         <<"El digito de entrada",+d
 
-    <<"Cifrado con el metodo del Cesar con desplazamiento",+d
+         <<"Cifrado con el metodo del Cesar con desplazamiento",+d
 
-    <<"El digito cifrado es",+c
+         <<"El digito cifrado es",+c
     
 Fin
