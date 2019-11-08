@@ -360,12 +360,45 @@ Fin
 
 ### 8.La tolerancia de componentes críticos en un sistema se determina por la aplicación de acuerdo con la siguiente tabla:
 
+  Inicio
+   
+      //Declaracion de variables
 
+        tolerancia, d(0-n)
 
+      //Inicializacion de variables
 
+        tolerancia <--0
 
+      //Entrada de datos
 
+        <<"Ingresar el valor de tolerancia"
+  
+        >> tolelaracncia
 
+      //Salida
+
+        Si(tolerancia < 0.1)entonces
+
+           <<"Exploración espacial"
+
+        Sino
+ 
+           Si(tolenrancia >= 0.1) entonces
+              <<"Grado militar"
+           Sino
+              Si(tolerancia >=1 & tolerancia <10)entonces
+
+                 <<"Grado comercial"
+              Sino
+                 Si(tolerancia >=10)entonces
+                   <<"Grado de juguete"
+                 Fin_si
+              Fin_si
+           Fin_si  
+        Fin_si
+
+  Fin 
 
 ### 10.Escriba un programa que lea tres enteros y emita un mensaje que indique si están o no en orden numerico.  
 
