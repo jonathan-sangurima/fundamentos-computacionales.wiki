@@ -485,4 +485,42 @@ Fin
 
 ### 18.Haga un programa que reciba como entrada tres numeros y diga si hay alguno que sea multiplo de los otros dos, en caso afirmativo debe decir cual es.
 
+  Inicio
+   
+      //Declaracion de variables
+
+        num1, i[0-n], num2, i[0-n], num3, i[0-n]
+
+      //Inicializacion de variables
+
+        num1 <--0, num2 <-- 0, num3 <-- 0
+
+      //Entrada de datos
+
+        <<"Ingresar el numero 1"
+  
+        >> num1
+
+        <<"Ingresar el numero 2"
+
+        >> num2
+
+        <<"Ingresar el numero 3"
+
+        >> num3
+
+      //Salida
+
+        Si((num1, num2, num3) alguno es multiplo)entonces
+
+          <<"El numero multiplo es", num
+
+        Sino
+ 
+          <<"Ninguno es multiplo"
+
+        Fin_si
+
+  Fin
+
 
