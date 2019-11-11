@@ -23,6 +23,49 @@ clave==[(5)(A-Z)(a-z),(8)((o-n)(¡3,¡5,¡7))]
 
 ### 23.Indentifique las variables del siguiente enunciado y desarrollar, algoritmos orientado a datos, miniespecificaciones y prueba de escritorio del siguiente ejercicio.
 
+Inicio
+   
+      //Declaracion de variables
+
+        cant, d[0-n], descuento, d[0-n]
+
+      //Inicializacion de variables
+
+        cant <--0, descuento <-- 0
+
+      //Entrada de datos
+
+        <<"Ingresar la cantidad de libros que desea comprar"
+  
+        >> cant
+
+      //Salida
+
+        Si((cant > 5)&(cant < 9)&(cant > 10))entonces
+         
+           Si(cant > 5)&(canta < 9)entonces 
+
+             <<"El descuento es:",tipoCliente -4%
+       
+           Sino
+
+             <<"No hay descuento"
+
+           Fin_si
+
+        Sino
+
+           Si(cant > 10)entonces
+
+             <<"El descuento es:", tipoCliente -8%
+
+           Sino
+
+             <<"No hay descuento"
+   
+           Fin_si
+
+  Fin
 
 
 
