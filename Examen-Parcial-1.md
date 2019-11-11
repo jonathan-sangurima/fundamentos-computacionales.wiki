@@ -85,31 +85,28 @@ Inicio
 
       //Entrada de datos
 
-        <<"Ingresar el numero de alumnos"
+        <<"Ingresar el numero a verificar"
   
-        >> alum
-       
-      //Proceso
-
-        pagoAlum <-- alum * costo
+        >> num
 
       //Salida
 
-        Si(alum >= 100)entonces
+        Si((num % 2 == 0)entonces
 
-          <<"El pago de cada alumno:",alum * 65,"es:",pagoAlum
+          <<"El numero es par"
+
+            Si(num > 0)entonces
+
+              <<"El numero es positivo"
+
+            Sino
+
+              <<"El numero es negativo"
        
-        Si(alum >=50 &<=99)entonces
+        Sino
 
-          <<"El pago de cada alumno:",alum * 70,"es:",pagoAlum
+          <<"El numero es impar"
 
-        Si(alum >=30 & <=49)entonces
-
-          <<"El pago de cada alumno:",alum * 95,"es:",pagoAlum
-
-        Si(alum <=30)entonces
-
-          <<"El pago de cada alumno es:",4000
    
         Fin_si
 
