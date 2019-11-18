@@ -14,53 +14,55 @@ _*Jonathan Sangurima*_
 
 Inicio
 
-    //
+      //
  
-      din, d[0-n], opt, i[0-n],
+         din, d[0-n], opt, i[0-n],
 
-      paqA, paqB, paqC, paqD, d[0-n]
+         paqA, paqB, paqC, paqD, d[0-n]
 
-    //
+      //
 
-      din <-- 0, opt <-- 0, paqA <-- 0, paqB <-- 0, paqC <-- 0, paqD <--0
+         din <-- 0, opt <-- 0, paqA <-- 0, paqB <-- 0, paqC <-- 0, paqD <--0
 
-    //
+      //
 
-      <<"Ingresar el dinero que recibio"
+         <<"Ingresar el dinero que recibio"
 
-      >> din
+         >> din
 
-      <<"Ingresar tipo de paquete"
+         <<"Ingresar tipo de paquete"
 
-      >> opt
+         >> opt
 
-    //
+      //
 
-      Dependiendo_De
+         Dependiendo_De
          
-          Opcion 1:
+             Opcion 1:
 
-              paqA <-- din = 50,000
+                 paqA <-- din = 50,000
 
-          Fin
+             Fin
 
-          Opcion 2:
+             Opcion 2:
 
-              paqB <-- din < 50,000 & >20,000
+                 paqB <-- din < 50,000 & >20,000
 
-          Fin
+             Fin
 
-          Opcion 3:
+             Opcion 3:
 
-              paqC <-- din < 20,000 & > 10,000
+                 paqC <-- din < 20,000 & > 10,000
 
-          Fin
+             Fin
 
-          Sino
+             Sino
 
-              paqD <-- din < 10,000
+                 paqD <-- din < 10,000
 
       Fin_Dependiendo_De
+
+Fin
 
    
 
