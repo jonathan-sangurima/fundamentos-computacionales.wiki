@@ -98,7 +98,7 @@ Inicio
 
             cont <-- cont + 1
 
-            num<-- num -+- cont
+            num<-- num + cont
 
               <<"El número mayor es :", + num
 
@@ -161,6 +161,56 @@ Inicio
         <<"El valor de ventas de 10001 a 20000 es:", subtotal2
 
         <<"El valor total de las ventas es :", total
+
+Fin
+
+**Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y reprobados.**
+
+Inicio
+
+      //
+
+        lim, cont, i[0-n], nota, d[0-n], alum, x(A-Z)(a-z)
+
+      //
+
+        lim <-- 0, cont <-- 0, nota <-- 0
+
+      //
+
+        <<"Ingrese el limite"
+
+        >> lim
+
+        <<"Ingrese el nombre de alumno"
+
+        >> alum
+
+        <<"Ingrese la nota del alumno"
+
+        >> nota
+
+      //
+
+        Mientras( cont < lim ) hacer
+ 
+            Si((nota >= 14) && (nota <= 20))entonces
+
+                 <<"El alumno:", alum "esta aprobado"
+
+            Sino
+
+                 Si((nota >=0) && (nota <=13.99))entonces
+
+                     <<"El alumno:", alumn "esta reprobado"
+
+                 Fin_si 
+
+            Fin_Si
+
+              cont <-- cont + 1
+
+        Fin_Mientras
 
 Fin
 
