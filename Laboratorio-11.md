@@ -84,10 +84,6 @@ Inicio
 
 Fin
 
-
-
-
-
 ### **Ejercicio 2**
 
 ºRealice una miniespecificación que permita determinar qué paquete se puede comprar una persona con el dinero que recibirá en diciembre, considerando lo siguiente:
