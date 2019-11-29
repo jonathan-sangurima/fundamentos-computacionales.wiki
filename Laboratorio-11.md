@@ -44,11 +44,15 @@ Inicio
 
                 <<"El dia de la semana es :", lunes
 
-          Opcio 2:
+          Fin
+
+          Opcion 2:
 
               lunes <-- 2
 
                 <<"El dia de la semana es :", martes
+
+          Fin
 
           Opcion 3:
 
@@ -56,11 +60,15 @@ Inicio
 
                 <<"El dia de la semana es :", miercoles
 
+          Fin
+
           Opcion 4:
 
               lunes <-- 4
 
                 <<"El dia de la semana es :", jueves
+
+          Fin
 
           Opcion 5:
 
@@ -68,17 +76,23 @@ Inicio
 
                 <<"El dia de la semana es :", viernes
 
+          Fin
+
           Opcion 6:
 
               lunes <-- 6
 
                 <<"El dia de la semana es :", sabado
 
+          Fin
+
           Opcion 7:
 
               lunes <-- 7
 
                 <<"El dia de la semana es :", domingo
+
+          Fin
 
         Fin_Dependiendo_De
 
