@@ -7,6 +7,86 @@ _*Jonathan Sangurima*_
 
 ºSe desea realizar una miniespecificación que escriba los nombres de los dias de la semana en funcio del valor de una variable DIA introducida por teclado.
 
+Inicio
+      //
+      
+        dia, lune, martes, miercoles, jueves, viernes, sabado, domingo, x(A-Z)(a-z), opt, i[0-n]
+      
+      //
+
+        opt <-- 0
+
+      //
+
+        <<"Dia de la semana"
+
+        <<"1: lunes"
+
+        <<"2: martes"
+ 
+        <<"3: miercoles"
+
+        <<"4: jueves"
+
+        <<"5: viernes"
+
+        <<"6: sabado"
+
+        <<"7:domingo"
+
+      //
+
+        Dependiendo_De
+
+          Opcion 1:
+
+              lunes <-- 1
+
+                <<"El dia de la semana es :", lunes
+
+          Opcio 2:
+
+              lunes <-- 2
+
+                <<"El dia de la semana es :", martes
+
+          Opcion 3:
+
+              lunes <-- 3
+
+                <<"El dia de la semana es :", miercoles
+
+          Opcion 4:
+
+              lunes <-- 4
+
+                <<"El dia de la semana es :", jueves
+
+          Opcion 5:
+
+              lunes <-- 5
+
+                <<"El dia de la semana es :", viernes
+
+          Opcion 6:
+
+              lunes <-- 6
+
+                <<"El dia de la semana es :", sabado
+
+          Opcion 7:
+
+              lunes <-- 7
+
+                <<"El dia de la semana es :", domingo
+
+        Fin_Dependiendo_De
+
+Fin
+
+
+
+
 
 ### **Ejercicio 2**
 
