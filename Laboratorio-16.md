@@ -31,27 +31,27 @@ Inicio
 
            <<”Ingrese los elementos de la fila:“, +i
 
-                Para ( j <- 0; j < n ; j++) hacer
+                 Para ( j <- 0; j < n ; j++) hacer
 
-	            <<”Ingrse el elemnto en la posición:”, +i ”," +j
+	              <<”Ingrse el elemnto en la posición:”, +i ”," +j
 
-	            >>A[i,j]
+	              >>A[i,j]
 
-                Fin_Para
+                 Fin_Para
 
        Fin_Para
 
        Para(i <- 0; i < n; i++) hacer
 
-           Para( j <- 0; j < n; j++) hacer
+            Para( j <- 0; j < n; j++) hacer
 
-	        Si(i==j)entonces
+	          Si(i==j)entonces
 
-		    sum <- sum + A[i,j]
+		       sum <- sum + A[i,j]
 
-	        Fin_Si
+	          Fin_Si
 
-           Fin_Para
+            Fin_Para
 
        Fin_Para 
 
